@@ -43,11 +43,20 @@ console.log("===========================================");
 import virgil from "./tasks/virgil/index.js";
 
 (function taskVirgil() {
+  // triangle
   try {
     const triangle = virgil.triangle(5);
     console.log(triangle);
   } catch (error) {
     console.log(error.message);
   }
+  // rentang
+  try {
+    const rentang = virgil.buatRentang(5, 10);
+    console.log(rentang);
+  } catch (error) {
+    console.log(error.message);
+  }
+  //
 })();
 console.log("===========================================");
