@@ -39,3 +39,15 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+import virgil from "./tasks/virgil/index.js";
+
+(function taskVirgil() {
+  try {
+    const triangle = virgil.triangle(5);
+    console.log(triangle);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+console.log("===========================================");
