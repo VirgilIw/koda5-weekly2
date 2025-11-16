@@ -40,6 +40,10 @@ console.log("===========================================");
 })();
 console.log("===========================================");
 
+/**
+ * Task Virgil
+ */
+
 import virgil from "./tasks/virgil/index.js";
 
 (function taskVirgil() {
@@ -64,16 +68,24 @@ import virgil from "./tasks/virgil/index.js";
   } catch (error) {
     console.log(error.message);
   }
-  //
+  // then-catch
   try {
     const thenCatch = virgil.thenCatch();
     console.log(thenCatch);
   } catch (error) {
     console.log(error.message);
   }
+  // // async - await;
   try {
     const async = virgil.fetchAsync();
     console.log(async);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // get data from server
+  try {
+    const getFromServer = virgil.getDataFromServer(true, virgil.processData);
+    console.log(getFromServer);
   } catch (error) {
     console.log(error.message);
   }
