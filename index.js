@@ -64,5 +64,18 @@ import virgil from "./tasks/virgil/index.js";
   } catch (error) {
     console.log(error.message);
   }
+  //
+  try {
+    const thenCatch = virgil.thenCatch();
+    console.log(thenCatch);
+  } catch (error) {
+    console.log(error.message);
+  }
+  try {
+    const async = virgil.fetchAsync();
+    console.log(async);
+  } catch (error) {
+    console.log(error.message);
+  }
 })();
 console.log("===========================================");
