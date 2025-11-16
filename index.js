@@ -58,5 +58,11 @@ import virgil from "./tasks/virgil/index.js";
     console.log(error.message);
   }
   //
+  try {
+    const process = virgil.processNumbers([1, 3, 5, 9]);
+    console.log(process);
+  } catch (error) {
+    console.log(error.message);
+  }
 })();
 console.log("===========================================");
